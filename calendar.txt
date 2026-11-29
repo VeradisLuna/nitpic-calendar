@@ -402,6 +402,17 @@ end 4.30pm
 link https://www.instagram.com/transaidcymru/
 linktext Instagram
 
+ddate 13/12/2026
+id 2026-12-13-cqbc
+group other
+info Cardiff Queer Book Club|December Cosy Catch-Up!
+audience queer community
+flagline pride plus
+start 11.30am
+end 1pm
+link https://www.instagram.com/cardiffqueerbookclub/
+linktext Instagram
+
 ddate 14/12/2026
 id 2026-12-14-games
 group nitpic

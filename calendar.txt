@@ -347,6 +347,17 @@ end 8.15pm
 link https://notaphase.org/projects/misfits/
 linktext Not A Phase
 
+ddate 7/12/2026
+id 2026-12-07-cymraeg
+group nitpic
+info Clwb Cymraeg NITPIC
+audience TIN
+flagline trans intersex nonbinary
+start 6.30pm
+end 8.00pm
+link https://www.instagram.com/nitpic.cardiff/
+linktext Instagram
+
 ddate 9/12/2026
 id 2026-12-9-yoga
 group misfits
@@ -357,6 +368,17 @@ start 7.15pm
 end 8.15pm
 link https://notaphase.org/projects/misfits/
 linktext Not A Phase
+
+ddate 11/12/2026
+id 2026-12-11-craft
+group nitpic
+info NITPIC craft club|and winter gift exchange
+audience TIN
+flagline trans intersex nonbinary
+start 6pm
+end 8pm
+link https://www.instagram.com/nitpic.cardiff/
+linktext Instagram
 
 ddate 11/12/2026
 id 2026-12-11-swim
@@ -378,6 +400,28 @@ flagline trans intersex nonbinary
 start 3pm
 end 4.30pm
 link https://www.instagram.com/transaidcymru/
+linktext Instagram
+
+ddate 14/12/2026
+id 2026-12-14-games
+group nitpic
+info NITPIC games night
+audience TIN
+flagline trans intersex nonbinary
+start 6pm
+end 10pm
+link https://www.instagram.com/nitpic.cardiff/
+linktext Instagram
+
+ddate 16/12/2026
+id 2026-12-16-books
+group nitpic
+info NITPIC book club|Trans Wizard Harriet Porber and the Bad Boy Parasaurolophus by Chuck Tingle
+audience TIN
+flagline trans intersex nonbinary
+start 6pm
+end 7.30pm
+link https://www.instagram.com/nitpic.cardiff/
 linktext Instagram
 
 ddate 16/12/2026

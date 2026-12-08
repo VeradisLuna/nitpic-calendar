@@ -391,17 +391,6 @@ end 8.30pm
 link https://www.instagram.com/transaidcymru/
 linktext Instagram
 
-ddate 12/12/2026
-id 2026-12-12-tac
-group tac
-info Trans Aid Cymru social
-audience TIN
-flagline trans intersex nonbinary
-start 3pm
-end 4.30pm
-link https://www.instagram.com/transaidcymru/
-linktext Instagram
-
 ddate 13/12/2026
 id 2026-12-13-cqbc
 group other

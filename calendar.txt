@@ -369,10 +369,10 @@ end 8.15pm
 link https://notaphase.org/projects/misfits/
 linktext Not A Phase
 
-ddate 11/12/2026
-id 2026-12-11-craft
+ddate 10/12/2026
+id 2026-12-10-craft
 group nitpic
-info NITPIC craft club|and winter gift exchange
+info NITPIC craft club
 audience TIN
 flagline trans intersex nonbinary
 start 6pm
@@ -405,7 +405,7 @@ linktext Instagram
 ddate 14/12/2026
 id 2026-12-14-games
 group nitpic
-info NITPIC games night
+info NITPIC games night|and winter gift exchange
 audience TIN
 flagline trans intersex nonbinary
 start 6pm

@@ -435,6 +435,17 @@ end 8.15pm
 link https://notaphase.org/projects/misfits/
 linktext Not A Phase
 
+ddate 21/12/2026
+id 2026-12-21-garddio
+group garddio
+info Queer Winter Solstice - Pontypridd
+audience queer
+flagline pride
+start 7pm
+end 8.30pm
+link https://www.eventbrite.com/e/queer-winter-solstice-tickets-2006383648503
+linktext Eventbrite
+
 ddate 26/12/2026
 id 2026-12-26-tac
 group tac
@@ -489,3 +500,4 @@ start 3pm
 end 4.30pm
 link https://www.instagram.com/transaidcymru/
 linktext Instagram
+
